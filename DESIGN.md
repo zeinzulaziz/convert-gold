@@ -277,10 +277,10 @@ Well background, border 1px, radius 10px, tinggi 48px, teks 15px 600 tabular, pl
 
 ### Brand Marks (merek logam)
 Kartu 1g memakai mark merek di kiri dan label "1 GRAM" dim di kanan (tag pills berwarna dihapus):
-- **Antam:** wordmark "ANTAM" 800, tracking 0.1em, Antam Red (teks, bukan logo resmi).
-- **Pegadaian:** logo resmi SVG (`assets/pegadaian-logo.svg`, public domain, © PT Pegadaian, diekstrak dari laporan tahunan Pegadaian) ditaruh di atas chip putih kecil agar terbaca di kedua tema.
-- **UBS:** wordmark "UBS" 800, tracking 0.1em, UBS Blue. UBS tetap berlabel estimasi; bukan artwork resmi UBS.
-Wordmark Antam/UBS = tipografi teks biasa, bukan reproduksi logo resmi (Antam/UBS tidak menyediakan aset yang dapat di-fetch).
+- **Antam:** logo resmi PNG (`assets/antam-logo.png`) di chip putih; sumber: seeklogo.com (agregator yang mengekstrak logo dari situs resmi). Dipakai untuk identifikasi merek (nominative use), bukan lisensi resmi.
+- **Pegadaian:** logo resmi SVG (`assets/pegadaian-logo.svg`, public domain, © PT Pegadaian, diekstrak dari laporan tahunan Pegadaian) di chip putih.
+- **UBS:** wordmark "UBS" 800, tracking 0.1em, UBS Blue — artwork resmi tidak tersedia di sumber mana pun yang dapat diakses. UBS tetap berlabel estimasi.
+Kedua logo lama antam/pegadaian berada di chip putih agar terbaca di kedua tema.
 
 ### Navigation
 Header sticky translucent (surface 88% + blur). Wordmark: mark ingot + "GOLD CALC" 800 + tagline "EMAS INDONESIA, LIVE" 10px dim. Kanan: link Grafik (ikon + teks 44px), dot kurs live + teks, tombol theme toggle 44px (ikon moon/sun).
