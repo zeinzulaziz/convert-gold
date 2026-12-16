@@ -1,67 +1,67 @@
 {
   "source": "hargaemas.com",
-  "updatedAt": "14 Des 2026 06:56",
+  "updatedAt": "15 Des 2026 06:46",
   "prices": [
     {
       "gram": "0,5",
-      "antam": 1297500,
-      "pegadaian": 1318000
+      "antam": 1285500,
+      "pegadaian": 1306000
     },
     {
       "gram": "1",
-      "antam": 2495000,
-      "pegadaian": 2533000
+      "antam": 2471000,
+      "pegadaian": 2509000
     },
     {
       "gram": "2",
-      "antam": 4930000,
-      "pegadaian": 5004000
+      "antam": 4882000,
+      "pegadaian": 4956000
     },
     {
       "gram": "3",
-      "antam": 7370000,
-      "pegadaian": 7481000
+      "antam": 7298000,
+      "pegadaian": 7408000
     },
     {
       "gram": "5",
-      "antam": 12250000,
-      "pegadaian": 12434000
+      "antam": 12130000,
+      "pegadaian": 12312000
     },
     {
       "gram": "10",
-      "antam": 24445000,
-      "pegadaian": 24812000
+      "antam": 24205000,
+      "pegadaian": 24569000
     },
     {
       "gram": "25",
-      "antam": 60987000,
-      "pegadaian": 61902000
+      "antam": 60387000,
+      "pegadaian": 61293000
     },
     {
       "gram": "50",
-      "antam": 121895000,
-      "pegadaian": 123724000
+      "antam": 120695000,
+      "pegadaian": 122506000
     },
     {
       "gram": "100",
-      "antam": 243712000,
-      "pegadaian": 247368000
+      "antam": 241312000,
+      "pegadaian": 244932000
     },
     {
       "gram": "250",
-      "antam": 609015000,
+      "antam": 603015000,
       "pegadaian": 0
     },
     {
       "gram": "500",
-      "antam": 1217820000,
+      "antam": 1205820000,
       "pegadaian": 0
     },
     {
       "gram": "1000",
-      "antam": 2435600000,
+      "antam": 2411600000,
       "pegadaian": 0
     }
   ],
-  "fetchedAt": "2026-12-15T01:00:37.849Z"
+  "fetchedAt": "2026-12-16T01:00:35.070Z"
 }
