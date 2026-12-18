@@ -5,47 +5,47 @@
     {
       "gram": "0,5",
       "antam": 1279000,
-      "pegadaian": 1312000
+      "pegadaian": 1299000
     },
     {
       "gram": "1",
       "antam": 2458000,
-      "pegadaian": 2521000
+      "pegadaian": 2495000
     },
     {
       "gram": "2",
       "antam": 4856000,
-      "pegadaian": 4980000
+      "pegadaian": 4929000
     },
     {
       "gram": "3",
       "antam": 7259000,
-      "pegadaian": 7445000
+      "pegadaian": 7368000
     },
     {
       "gram": "5",
       "antam": 12065000,
-      "pegadaian": 12373000
+      "pegadaian": 12246000
     },
     {
       "gram": "10",
       "antam": 24075000,
-      "pegadaian": 24690000
+      "pegadaian": 24437000
     },
     {
       "gram": "25",
       "antam": 60062000,
-      "pegadaian": 61598000
+      "pegadaian": 60963000
     },
     {
       "gram": "50",
       "antam": 120045000,
-      "pegadaian": 123115000
+      "pegadaian": 121846000
     },
     {
       "gram": "100",
       "antam": 240012000,
-      "pegadaian": 246150000
+      "pegadaian": 243613000
     },
     {
       "gram": "250",
@@ -63,5 +63,5 @@
       "pegadaian": 0
     }
   ],
-  "fetchedAt": "2026-12-17T01:00:37.412Z"
+  "fetchedAt": "2026-12-18T01:00:36.365Z"
 }
